@@ -1,0 +1,10 @@
+flask==2.3.3
+openai-whisper==20231117
+ffmpeg-python==0.2.0
+python-dotenv==1.0.0
+flask-cors==4.0.0
+waitress==2.1.2
+reportlab==4.2.2
+torch==2.0.1
+psutil==5.9.0
+gputil==1.4.0

@@ -1,0 +1,12 @@
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+uploads/
+transcripts/
+.git/
+.gitignore
+.DS_Store
+node_modules/
+.env
